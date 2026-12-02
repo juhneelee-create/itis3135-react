@@ -25,6 +25,7 @@ body {
   color: var(--ink);
 }
 
+/* React mounts the app into this root element. */
 #root {
   min-height: 100vh;
   display: flex;
@@ -170,8 +171,8 @@ footer p {
   gap: 0.4rem 1rem;
 }
 
-.profile-links a,
-.profile-links a:visited {
+footer a,
+footer a:visited {
   color: #8c3d25;
 }
 
